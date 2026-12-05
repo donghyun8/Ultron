@@ -35,7 +35,7 @@ MiniFASNet PAD로 실물 얼굴과 휴대전화 화면에 표시된 얼굴을 �
 <table>
 <tr><th>키오스크 · 차량 카메라와 방향 제어</th><th>차량 · 실제 주행</th></tr>
 <tr>
-<td align="center"><img src="docs/media/rc-controller.gif" width="640" alt="차량 카메라 영상과 방향 버튼으로 구성된 키오스크"></td>
+<td align="center"><img src="docs/media/rc-controller.gif?camera=180" width="640" alt="차량 카메라 영상과 방향 버튼으로 구성된 키오스크"></td>
 <td align="center"><img src="docs/media/rc-car.gif" width="180" alt="실제 RC카가 방향을 바꾸며 주행하는 모습"></td>
 </tr>
 </table>
