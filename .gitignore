@@ -1,0 +1,59 @@
+# Python virtual environments
+.venv/
+.venv-*/
+venv/
+venv*/
+**/venv/
+**/venv*/
+
+# Python caches and tooling
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Local IDE and Codex state
+.vscode/
+.idea/
+.codex/
+.agents/
+
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Runtime data and personal biometric/audio data
+data/app.db
+data/*.db
+data/registered_faces/*
+!data/registered_faces/.gitkeep
+data/temp_audio/*
+!data/temp_audio/.gitkeep
+edge/captures/*
+!edge/captures/.gitkeep
+edge/audio_captures/*
+!edge/audio_captures/.gitkeep
+
+# Local wake-word recordings and generated device binaries
+edge/wakeword_data/
+edge/models/*.engine
+
+# OS and generated archives
+.DS_Store
+Thumbs.db
+*.zip
+
+# Device sessions and generated model downloads
+lease_start.json
+*.sqlite
+*.sqlite3
+*.db-journal
+*.db-wal
+*.db-shm
+edge/models/*.caffemodel
+edge/models/*.download

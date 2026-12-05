@@ -1,0 +1,5 @@
+paho-mqtt==1.6.1
+opencv-python
+
+# Prefer the OS package when possible for Raspberry Pi Camera Module 3:
+#   sudo apt install python3-picamera2

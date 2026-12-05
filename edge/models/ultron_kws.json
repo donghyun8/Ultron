@@ -1,0 +1,10 @@
+{
+  "sample_rate": 16000,
+  "window_seconds": 1.0,
+  "scan_hop_seconds": 0.1,
+  "threshold": 0.9,
+  "validation_false_accept_rate": 0.027777777777777776,
+  "validation_false_reject_rate": 0.0,
+  "positive_files": 30,
+  "negative_files": 60
+}

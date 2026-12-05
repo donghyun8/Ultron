@@ -1,0 +1,17 @@
+venv/
+venv*/
+__pycache__/
+*.py[cod]
+*$py.class
+
+captures/
+!captures/.gitkeep
+
+audio_captures/
+!audio_captures/.gitkeep
+
+.env
+.env.*
+!.env.example
+
+.DS_Store

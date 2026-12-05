@@ -1,0 +1,88 @@
+﻿<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ultron Logs</title>
+  <link rel="stylesheet" href="/static/logs/styles.css?v=20260624-3">
+</head>
+<body>
+  <main class="dashboard-shell">
+    <section class="dashboard-panel">
+      <header class="page-header">
+        <div>
+          <h1>로그 대시보드</h1>
+          <p id="last-updated">불러오는 중</p>
+        </div>
+        <button id="refresh-button" type="button">새로고침</button>
+      </header>
+
+      <section class="metric-grid" aria-label="요약 지표">
+        <article class="metric-card">
+          <span>최근 인증</span>
+          <strong id="recognition-total">0</strong>
+        </article>
+        <article class="metric-card">
+          <span>인증 성공</span>
+          <strong id="recognized-total">0</strong>
+        </article>
+        <article class="metric-card">
+          <span>최근 명령</span>
+          <strong id="command-total">0</strong>
+        </article>
+        <article class="metric-card">
+          <span>명령 성공률</span>
+          <strong id="command-success-rate">0%</strong>
+        </article>
+        <article class="metric-card">
+          <span>보조지표 의심</span>
+          <strong id="aux-feature-suspicious-total">0</strong>
+        </article>
+      </section>
+
+      <section class="content-grid">
+        <article class="panel-block">
+          <h2>최근 인증 유저</h2>
+          <div id="recent-users" class="list"></div>
+        </article>
+
+        <article class="panel-block">
+          <h2>최근 명령</h2>
+          <div id="recent-commands" class="list"></div>
+        </article>
+
+        <article class="panel-block">
+          <h2>인증 상태</h2>
+          <div id="recognition-status" class="status-list"></div>
+        </article>
+
+        <article class="panel-block">
+          <h2>명령 상태</h2>
+          <div id="command-status" class="status-list"></div>
+        </article>
+      </section>
+    </section>
+
+    <aside class="chat-panel">
+      <header class="chat-header">
+        <h2>로그 분석 채팅</h2>
+      </header>
+      <section id="messages" class="messages" aria-live="polite">
+        <div class="message assistant">
+          <div class="bubble">로그에 대해 물어보세요.</div>
+        </div>
+      </section>
+      <form id="chat-form" class="composer">
+        <input
+          id="message-input"
+          name="message"
+          autocomplete="off"
+          placeholder="예: 최근 실패 원인을 요약해줘"
+        >
+        <button type="submit">전송</button>
+      </form>
+    </aside>
+  </main>
+  <script src="/static/logs/app.js?v=20260624-3"></script>
+</body>
+</html>

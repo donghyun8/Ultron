@@ -1,0 +1,6 @@
+# PyQt5, NumPy, and OpenCV are provided by the JetPack 4.5 system Python.
+cffi==1.15.1
+sounddevice==0.4.4
+websocket-client==1.2.3
+pyserial==3.5
+paho-mqtt==1.6.1

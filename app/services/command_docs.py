@@ -1,0 +1,65 @@
+COMMAND_DOCUMENTS = [
+    {
+        "command": "move_forward",
+        "description": "기기를 앞으로 이동시키는 명령",
+        "examples": [
+            "앞으로 가",
+            "앞으로 이동해",
+            "전진해",
+            "직진해",
+            "조금 앞으로 가",
+            "go forward",
+            "move forward",
+        ],
+    },
+    {
+        "command": "move_backward",
+        "description": "기기를 뒤로 이동시키는 명령",
+        "examples": [
+            "뒤로 가",
+            "뒤로 이동해",
+            "후진해",
+            "조금 뒤로 가",
+            "뒤로 물러나",
+            "go backward",
+            "move backward",
+        ],
+    },
+    {
+        "command": "turn_left",
+        "description": "기기를 왼쪽으로 회전시키는 명령",
+        "examples": [
+            "왼쪽으로 돌아",
+            "좌회전해",
+            "왼쪽으로 방향 바꿔",
+            "왼쪽으로 틀어",
+            "turn left",
+            "go left",
+        ],
+    },
+    {
+        "command": "turn_right",
+        "description": "기기를 오른쪽으로 회전시키는 명령",
+        "examples": [
+            "오른쪽으로 돌아",
+            "우회전해",
+            "오른쪽으로 방향 바꿔",
+            "오른쪽으로 틀어",
+            "turn right",
+            "go right",
+        ],
+    },
+    {
+        "command": "take_photo",
+        "description": "카메라로 사진을 촬영하는 명령",
+        "examples": [
+            "사진 찍어",
+            "사진 한 장 찍어",
+            "촬영해",
+            "카메라 촬영해",
+            "캡처해",
+            "take a photo",
+            "capture image",
+        ],
+    },
+]

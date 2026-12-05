@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ultron Admin</title>
+  <link rel="stylesheet" href="/static/admin/styles.css?v=20260624-4">
+</head>
+<body>
+  <main class="shell">
+    <section class="workbench">
+      <header class="topbar">
+        <div>
+          <h1>사용자 관리</h1>
+          <p id="status-line">준비됨</p>
+        </div>
+        <button id="refresh-button" type="button">새로고침</button>
+      </header>
+
+      <section class="form-grid">
+        <form id="create-user-form" class="panel">
+          <h2>회원 생성</h2>
+          <label>
+            사용자 ID
+            <input name="user_id" required placeholder="user01" autocomplete="off">
+          </label>
+          <label>
+            권한
+            <select name="role">
+              <option value="user">user</option>
+              <option value="superuser">superuser</option>
+              <option value="viewer">viewer</option>
+            </select>
+          </label>
+          <button type="submit">생성</button>
+        </form>
+
+        <form id="face-register-form" class="panel face-panel">
+          <h2>얼굴 등록</h2>
+          <label>
+            사용자 ID
+            <input name="user_id" required placeholder="user01" autocomplete="off">
+          </label>
+          <label>
+            얼굴 이미지
+            <input id="face-image-input" name="image" type="file" accept="image/*" required>
+          </label>
+
+          <section class="annotation-tool" aria-label="보조 특징 등록">
+            <div class="tool-header">
+              <strong>보조 특징 박스</strong>
+              <button id="clear-annotations-button" class="ghost-button" type="button">전체 지우기</button>
+            </div>
+            <div id="annotation-canvas" class="annotation-canvas">
+              <img id="face-preview" alt="얼굴 미리보기">
+              <div class="grid-layer" aria-hidden="true"></div>
+              <div id="box-layer" class="box-layer"></div>
+              <span class="preview-empty">이미지를 선택하면 그리드가 표시됩니다.</span>
+            </div>
+            <div class="annotation-fields">
+              <label>
+                특징 종류
+                <select id="feature-type">
+                  <option value="mole">점</option>
+                  <option value="scar">흉터</option>
+                  <option value="tattoo">문신</option>
+                  <option value="eye_shape">눈 모양/처짐</option>
+                  <option value="skin_mark">피부 특징</option>
+                  <option value="other">기타</option>
+                </select>
+              </label>
+              <label>
+                설명
+                <input id="feature-note" placeholder="예: 왼쪽 눈꼬리가 살짝 아래로 처져 있음" autocomplete="off">
+              </label>
+            </div>
+            <p class="tool-caption">이미지 위에서 드래그하면 박스가 추가됩니다. 각 박스는 등록 시 LLM이 구조화해 보조지표로 저장합니다.</p>
+            <div id="annotation-list" class="annotation-list"></div>
+            <input id="aux-feature-json" name="aux_feature_annotations_json" type="hidden">
+          </section>
+
+          <button type="submit">등록</button>
+        </form>
+
+        <form id="face-auth-form" class="panel">
+          <h2>얼굴 인증 테스트</h2>
+          <label>
+            얼굴 이미지
+            <input name="image" type="file" accept="image/*" required>
+          </label>
+          <button type="submit">인증</button>
+        </form>
+
+        <form id="command-form" class="panel">
+          <h2>명령 처리 테스트</h2>
+          <label>
+            사용자 ID
+            <input name="user_id" required placeholder="user01" autocomplete="off">
+          </label>
+          <label>
+            명령 텍스트
+            <input name="text" required placeholder="앞으로 이동해" autocomplete="off">
+          </label>
+          <button type="submit">처리</button>
+        </form>
+      </section>
+    </section>
+
+    <aside class="side-panel">
+      <section class="panel result-panel">
+        <h2>처리 결과</h2>
+        <pre id="result-box">{}</pre>
+      </section>
+
+      <section class="panel">
+        <div class="panel-header">
+          <h2>사용자 조회</h2>
+        </div>
+        <div class="filters">
+          <input id="search-input" placeholder="사용자 ID 검색" autocomplete="off">
+          <select id="role-filter">
+            <option value="all">전체 권한</option>
+            <option value="user">user</option>
+            <option value="superuser">superuser</option>
+            <option value="viewer">viewer</option>
+          </select>
+          <select id="face-filter">
+            <option value="all">전체 얼굴</option>
+            <option value="registered">등록됨</option>
+            <option value="missing">미등록</option>
+          </select>
+        </div>
+        <div id="user-list" class="user-list"></div>
+      </section>
+
+      <section class="panel">
+        <h2>최근 처리</h2>
+        <div id="activity-list" class="activity-list"></div>
+      </section>
+    </aside>
+  </main>
+  <script src="/static/admin/app.js?v=20260624-4"></script>
+</body>
+</html>
