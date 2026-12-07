@@ -52,7 +52,7 @@ MiniFASNet PAD로 실물 얼굴과 휴대전화 화면에 표시된 얼굴을 �
 | ![음성 명령을 인식하고 전진 명령을 처리하는 화면](docs/media/voice-command.jpg) | ![viewer 역할에 허용되지 않은 제어 요청을 거부하는 화면](docs/media/permission-denied.jpg) |
 | [음성 명령 영상](docs/media/voice-command.mp4) | [권한 거부 영상](docs/media/permission-denied.mp4) |
 
-실제 녹화본을 사용했으며, 공개용 영상은 무음으로 변환하고 얼굴을 흐림 처리했습니다. [영상 목록과 설명](docs/DEMO.md)
+[시연 영상 목록](docs/DEMO.md)
 
 ## 동작 구조
 

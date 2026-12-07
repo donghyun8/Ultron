@@ -78,8 +78,4 @@ python rc_car/rc_daemon.py --mqtt-host 127.0.0.1 --rc-id rc-01 --simulate
 
 세부 옵션은 `python rc_car/rc_daemon.py --help`로 확인합니다.
 
-## 공개본 확인 범위
-
-Python 구문, 내부 문서 링크, 모델 해시, 명령 권한·nonce·세션의 순수 로직을 확인했습니다. 전체 ML 의존성 설치, 외부 API 호출, 카메라·서보·차량을 연결한 재실행은 수행하지 않았습니다. 포함 영상은 프로젝트에서 촬영한 실제 시연 기록입니다.
-
 [README로 돌아가기](../README.md)
